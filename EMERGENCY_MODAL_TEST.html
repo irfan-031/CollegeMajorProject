@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Modal Test</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white p-4">
+    <div class="max-w-md mx-auto">
+        <h1 class="text-2xl font-bold mb-6 text-center">Emergency Modal Test</h1>
+        
+        <button id="testEmergency" class="w-full bg-red-600 hover:bg-red-700 text-white py-4 px-6 rounded-lg font-semibold text-lg mb-4">
+            🚨 Test Emergency Modal
+        </button>
+
+        <div id="emergencyModal" class="hidden fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center z-50 p-4">
+            <div class="bg-slate-900 rounded-lg w-full max-w-md max-h-[90vh] overflow-y-auto">
+                <!-- Header -->
+                <div class="flex items-center justify-between p-4 border-b border-slate-700">
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-orange-500 rounded-full flex items-center justify-center mr-3">
+                            <span class="text-white font-bold text-lg">SOS</span>
+                        </div>
+                        <h2 class="text-white text-xl font-bold">NEED HELP</h2>
+                    </div>
+                    <button onclick="closeModal()" class="text-white text-2xl hover:text-gray-300">×</button>
+                </div>
+
+                <!-- Current Location -->
+                <div class="p-4 border-b border-slate-700">
+                    <div class="flex items-center mb-2">
+                        <span class="text-blue-400 mr-2">📍</span>
+                        <span class="text-white font-medium">Current Location</span>
+                    </div>
+                    <div class="text-white text-sm font-mono">
+                        16.086115, 80.155805
+                    </div>
+                    <div class="text-gray-400 text-xs mt-1">
+                        Accuracy: ±25.3 meters
+                    </div>
+                </div>
+
+                <!-- Emergency Response Statistics -->
+                <div class="p-4 bg-orange-600 rounded-lg mx-4 mt-4">
+                    <h3 class="text-purple-900 font-bold text-lg mb-3">Emergency Response Statistics</h3>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div class="bg-amber-800 p-3 rounded">
+                            <div class="text-white text-sm">Hospitals Found</div>
+                            <div class="text-green-400 font-bold text-xl">3</div>
+                        </div>
+                        <div class="bg-red-800 p-3 rounded">
+                            <div class="text-white text-sm">Police Stations</div>
+                            <div class="text-blue-300 font-bold text-xl">2</div>
+                        </div>
+                        <div class="bg-amber-800 p-3 rounded">
+                            <div class="text-white text-sm">Messages Sent</div>
+                            <div class="text-green-400 font-bold text-xl">5</div>
+                        </div>
+                        <div class="bg-red-800 p-3 rounded">
+                            <div class="text-white text-sm">Messages Failed</div>
+                            <div class="text-blue-300 font-bold text-xl">0</div>
+                        </div>
+                    </div>
+                    <div class="text-white text-xs mt-2">
+                        Last Updated: <span id="currentTime"></span>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="p-4">
+                    <div class="grid grid-cols-2 gap-3 mb-3">
+                        <button class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-4 rounded-lg flex items-center justify-center">
+                            <span class="mr-2">📍</span>
+                            Locate On Map
+                        </button>
+                        <button class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-4 rounded-lg flex items-center justify-center">
+                            <span class="mr-2">✈️</span>
+                            Navigation
+                        </button>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3 mb-4">
+                        <button class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-4 rounded-lg">
+                            Nearby Hospitals
+                        </button>
+                        <button class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-4 rounded-lg">
+                            Nearby Police Station
+                        </button>
+                    </div>
+                    <div class="text-green-400 text-sm text-center">
+                        Emergency services have been automatically notified
+                    </div>
+                </div>
+
+                <!-- Nearby Hospitals Notified -->
+                <div class="p-4">
+                    <h3 class="text-white font-bold text-lg mb-3">🏥 Nearby Hospitals Notified:</h3>
+                    <div class="space-y-3">
+                        <div class="bg-amber-800 border border-orange-600 rounded-lg p-3">
+                            <div class="flex justify-between items-start mb-2">
+                                <h4 class="text-white font-semibold">Chilakaluripet Government Hospital</h4>
+                                <button class="bg-green-600 hover:bg-green-700 text-white px-3 py-1 rounded text-sm flex items-center">
+                                    <span class="mr-1">📞</span>
+                                    Call
+                                </button>
+                            </div>
+                            <div class="text-gray-300 text-sm mb-1">
+                                Address: Chilakaluripet, Guntur, Andhra Pradesh 522616
+                            </div>
+                            <div class="text-gray-300 text-sm mb-1">
+                                Phone: +91-8647-222222
+                            </div>
+                            <div class="text-yellow-400 text-sm">
+                                Distance: 1.3 km away
+                            </div>
+                        </div>
+                        <div class="bg-amber-800 border border-orange-600 rounded-lg p-3">
+                            <div class="flex justify-between items-start mb-2">
+                                <h4 class="text-white font-semibold">Ramesh Hospitals</h4>
+                                <button class="bg-green-600 hover:bg-green-700 text-white px-3 py-1 rounded text-sm flex items-center">
+                                    <span class="mr-1">📞</span>
+                                    Call
+                                </button>
+                            </div>
+                            <div class="text-gray-300 text-sm mb-1">
+                                Address: Ring Road, Near ITC, Guntur, Andhra Pradesh 522007
+                            </div>
+                            <div class="text-gray-300 text-sm mb-1">
+                                Phone: +91-863-2466666
+                            </div>
+                            <div class="text-yellow-400 text-sm">
+                                Distance: 39 km away
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nearby Police Stations Notified -->
+                <div class="p-4">
+                    <h3 class="text-white font-bold text-lg mb-3">👮 Nearby Police Stations Notified:</h3>
+                    <div class="space-y-3">
+                        <div class="bg-amber-800 border border-orange-600 rounded-lg p-3">
+                            <div class="flex justify-between items-start mb-2">
+                                <h4 class="text-white font-semibold">Guntur Urban Police Station</h4>
+                                <button class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded text-sm flex items-center">
+                                    <span class="mr-1">📞</span>
+                                    Call
+                                </button>
+                            </div>
+                            <div class="text-gray-300 text-sm mb-1">
+                                Address: Guntur, Andhra Pradesh
+                            </div>
+                            <div class="text-gray-300 text-sm mb-1">
+                                Phone: +91-863-2222222
+                            </div>
+                            <div class="text-yellow-400 text-sm">
+                                Distance: 39 km away
+                            </div>
+                        </div>
+                        <div class="bg-amber-800 border border-orange-600 rounded-lg p-3">
+                            <div class="flex justify-between items-start mb-2">
+                                <h4 class="text-white font-semibold">Pedakakani Police Station</h4>
+                                <button class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded text-sm flex items-center">
+                                    <span class="mr-1">📞</span>
+                                    Call
+                                </button>
+                            </div>
+                            <div class="text-gray-300 text-sm mb-1">
+                                Address: Pedakakani, Guntur, Andhra Pradesh
+                            </div>
+                            <div class="text-gray-300 text-sm mb-1">
+                                Phone: +91-8645-230101
+                            </div>
+                            <div class="text-yellow-400 text-sm">
+                                Distance: 45 km away
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Action Buttons -->
+                <div class="p-4 border-t border-slate-700">
+                    <div class="grid grid-cols-2 gap-3 mb-3">
+                        <button class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-4 rounded-lg">
+                            I AM SAFE
+                        </button>
+                        <button onclick="closeModal()" class="bg-gray-600 hover:bg-gray-700 text-white font-bold py-3 px-4 rounded-lg">
+                            CLOSE
+                        </button>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                        <button class="bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-4 rounded-lg flex items-center justify-center">
+                            <span class="mr-2">🚨</span>
+                            Call 911
+                        </button>
+                        <button class="bg-orange-600 hover:bg-orange-700 text-white font-bold py-3 px-4 rounded-lg flex items-center justify-center">
+                            <span class="mr-2">SOS</span>
+                            Call 112
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showModal() {
+            document.getElementById('emergencyModal').classList.remove('hidden');
+            document.getElementById('currentTime').textContent = new Date().toLocaleTimeString();
+        }
+
+        function closeModal() {
+            document.getElementById('emergencyModal').classList.add('hidden');
+        }
+
+        document.getElementById('testEmergency').addEventListener('click', showModal);
+
+        // Close modal when clicking outside
+        document.getElementById('emergencyModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html> 

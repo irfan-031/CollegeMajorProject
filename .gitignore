@@ -1,0 +1,194 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Dependency directories
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+
+# Gatsby files
+.cache/
+public
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# Capacitor specific
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+android/capacitor.settings.gradle
+android/app/src/main/assets/public/
+ios/App/build/
+ios/App/App/public/
+ios/App/App/App/public/
+
+# PWA specific
+public/sw.js.map
+public/workbox-*.js
+public/workbox-*.js.map
+
+# Test files
+*.test.js
+*.test.js.map
+*.spec.js
+*.spec.js.map
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Local development
+.local
+.localhost
+
+# Error logs
+error.log
+error-*.log
+
+# Performance monitoring
+.webpack/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional: Uncomment if you want to ignore these
+# .vscode/settings.json
+# .vscode/launch.json
+# .vscode/extensions.json
+
+# Optional: Uncomment if you want to ignore these
+# .idea/workspace.xml
+# .idea/tasks.xml
+# .idea/usage.statistics.xml
+# .idea/dictionaries/
+# .idea/shelf/
+
+# Optional: Uncomment if you want to ignore these
+# *.iml
+# modules.xml
+# .idea/misc.xml
+# .idea/modules.xml
+
+# Optional: Uncomment if you want to ignore these
+# .idea/compiler.xml
+# .idea/libraries/
+# .idea/jarRepositories.xml
+
+# Optional: Uncomment if you want to ignore these
+# .idea/artifacts/
+# .idea/runConfigurations.xml
+
+# Optional: Uncomment if you want to ignore these
+# .idea/dataSources/
+# .idea/dataSources.ids
+# .idea/sqlDataSources.xml
+
+# Optional: Uncomment if you want to ignore these
+# .idea/dynamic.xml
+# .idea/uiDesigner.xml
+# .idea/render.experimental.xml
+
+# Optional: Uncomment if you want to ignore these
+# .idea/shelf/
+# .idea/usage.statistics.xml
+# .idea/tasks.xml
+# .idea/workspace.xml
+
+# Optional: Uncomment if you want to ignore these
+# .idea/compiler.xml
+# .idea/libraries/
+# .idea/jarRepositories.xml
+
+# Optional: Uncomment if you want to ignore these
+# .idea/artifacts/
+# .idea/runConfigurations.xml
+
+# Optional: Uncomment if you want to ignore these
+# .idea/dataSources/
+# .idea/dataSources.ids
+# .idea/sqlDataSources.xml
+
+# Optional: Uncomment if you want to ignore these
+# .idea/dynamic.xml
+# .idea/uiDesigner.xml
+# .idea/render.experimental.xml

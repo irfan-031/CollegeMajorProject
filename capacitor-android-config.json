@@ -1,0 +1,43 @@
+{
+  "name": "Smart Emergency Response",
+  "description": "Emergency response app with auto-save and Android sync",
+  "version": "1.0.0",
+  "androidConfig": {
+    "permissions": [
+      "android.permission.ACCESS_FINE_LOCATION",
+      "android.permission.ACCESS_COARSE_LOCATION",
+      "android.permission.SEND_SMS",
+      "android.permission.CALL_PHONE",
+      "android.permission.WRITE_EXTERNAL_STORAGE",
+      "android.permission.READ_EXTERNAL_STORAGE",
+      "android.permission.INTERNET",
+      "android.permission.WAKE_LOCK"
+    ],
+    "preferences": {
+      "autoSave": true,
+      "syncInterval": 30000,
+      "storageLocation": "internal"
+    },
+    "plugins": [
+      "@capacitor/preferences",
+      "@capacitor/device",
+      "@capacitor/geolocation",
+      "@capacitor/local-notifications"
+    ]
+  },
+  "autoSaveSettings": {
+    "enabled": true,
+    "syncToAndroid": true,
+    "syncInterval": 30,
+    "compressionEnabled": true,
+    "encryptionEnabled": false,
+    "maxStorageSize": "10MB",
+    "retentionDays": 30
+  },
+  "emergencySettings": {
+    "autoDetection": true,
+    "locationTracking": true,
+    "backgroundSync": true,
+    "offlineMode": true
+  }
+}
